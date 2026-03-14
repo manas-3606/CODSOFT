@@ -1,0 +1,17 @@
+{
+  // Disable inline suggestions from GitHub Copilot (if installed)
+  "github.copilot.enable": false,
+  "github.copilot.inlineSuggest.enable": false,
+
+  // Disable editor suggestion popups
+  "editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": false
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+
+  // Optionally disable parameter hints / suggestion help
+  "editor.parameterHints.enabled": false
+}
